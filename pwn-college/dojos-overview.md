@@ -1,3 +1,4 @@
+
 # pwn.college – Linux Luminarium: Commands and Piping
 
 **Prepared by:** Sori Likisa  
@@ -222,7 +223,7 @@ yes-yes
 | `>>` | Appending output |
 | `2>` | Redirecting errors |
 | `<` | Redirecting input |
-| `\|` | Connecting commands |
+| `|` | Connecting commands |
 
 ## 5. Conclusion
 

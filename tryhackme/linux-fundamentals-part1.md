@@ -7,6 +7,7 @@ When I started this room, my goal wasn't just to type commands to grab the flags
 
 ---
 
+<<<<<<< HEAD
 ## Task 1 : Why Linux Matters (Background)
 
 Before touching the terminal, the room gives a quick history check. Linux powers servers, cloud infrastructure, routers, and almost every security tool we use in cybersecurity.
@@ -14,6 +15,14 @@ Before touching the terminal, the room gives a quick history check. Linux powers
 TryHackMe gives us an in-browser Linux machine so we don't have to install anything locally first. Once the machine boots up, everything happens inside the bash shell.
 
 ---
+=======
+## Task 1  Why Linux Matters (Background)
+
+Before touching the terminal, the room gives a quick history check. Linux powers servers, cloud infrastructure, routers, and almost every security tool we use in cybersecurity
+
+TryHackMe gives us an in-browser Linux machine so we don't have to install anything locally first. Once the machine boots up, everything happens inside the bash shell.
+
+>>>>>>> origin/main
 
 ## Task 2: Running Your First Commands (`echo` and `whoami`)
 
@@ -21,8 +30,12 @@ Think of these two commands as saying "hello" to the system and checking your ID
 
 ### 1. `echo` — Printing Text Back to the Screen
 `echo` simply repeats whatever text you pass to it back into the terminal. It sounds too simple at first, but later on we combine it with redirection (`>` and `>>`) to write lines into files without opening a text editor.
+<<<<<<< HEAD
 
 **Try it yourself:**
+=======
+Example
+>>>>>>> origin/main
 ```bash
 echo "Hello Friend"
 echo "TryHackMe"
@@ -37,10 +50,17 @@ whoami
 # Output: tryhackme
 ```
 
+<<<<<<< HEAD
 ![TryHackMe terminal showing whoami and echo command output](../screenshots/01-whoami-echo.png)
 *Screenshot: Terminal proof showing my current username (tryhackme) and printing text with echo.*
 
 ### Task 4 Solved Answers
+=======
+![TryHackMe terminal showing whoami and echo command output](![Screenshot: whoami and echo](../screenshots/01-whoami-echo.png))
+*Screenshot: Terminal proof showing my current username (tryhackme) and printing text with echo.*
+
+### Task 2 Solved Answers
+>>>>>>> origin/main
 - **If we wanted to output the text "TryHackMe", what would our command be?**  
   `echo TryHackMe` (or `echo "TryHackMe"`)
 - **What is the username of who you're logged in as on your deployed Linux machine?**  
@@ -80,10 +100,17 @@ Without a mouse or file explorer window, you use four core commands to see what 
    # Hello World
    ```
 
+<<<<<<< HEAD
 ![TryHackMe terminal showing ls, cd, pwd, and cat output inside folder4](../screenshots/02-ls-cd-pwd-cat.png)
 *Screenshot: Listing directories, checking my full path with pwd, moving into folder4, and reading the note.*
 
 ### Task 3 Solved Answers
+=======
+![TryHackMe terminal showing ls, cd, pwd, and cat output inside folder4](![Screenshot: Linux navigation commands](../screenshots/02-ls-cd-pwd-cat.png))
+*Screenshot: Listing directories, checking my full path with pwd, moving into folder4, and reading the note.*
+
+### Task Solved Answers
+>>>>>>> origin/main
 - **On the Linux machine that you deploy, how many folders are there?**  
   `4` (`folder1`, `folder2`, `folder3`, `folder4`)
 - **Which directory contains a file?**  
@@ -122,7 +149,11 @@ grep "THM" access.log
 ```
 Instead of reading hundreds of web requests by eye, `grep` jumped straight to the line containing the flag.
 
+<<<<<<< HEAD
 ![TryHackMe terminal showing find -name and grep THM access.log output](../screenshots/03-find-grep-access-log.png)
+=======
+![TryHackMe terminal showing find -name and grep THM access.log output](![Screenshot: find and grep commands](../screenshots/03-find-grep-access-log.png))
+>>>>>>> origin/main
 *Screenshot: Locating passwords.txt with find and pulling the THM{ACCESS} flag out of access.log with grep.*
 
 ### Task 6 Solved Answers
@@ -151,6 +182,12 @@ cat passwords
 # password123
 # tryhackme
 
+<<<<<<< HEAD
+=======
+*Screenshot: Practicing > to create/overwrite a file and >> to append a second line without erasing the first.*
+
+---
+>>>>>>> origin/main
 
 ## Quick Practice Cheat Sheet (For Review)
 
